@@ -1,7 +1,7 @@
 ---
 title: "What Is Christian Middle Earth"
-date: 2026-08-07T21:03:09-05:00
-draft: true
+date: 2024-12-20T21:03:09-05:00
+draft: false
 weight: 2
 tags: []
 ---
@@ -12,7 +12,7 @@ Regardless of who is to blame for this gap, there exists a subset of individuals
 
 >Christian Middle Earth is that realm between actual biblical scholars (people with real credentials who write for peer review — and mostly write for themselves) and the largest realm, the local church, where serious biblical content is like a Bigfoot sighting.[^1]
 
-By “in-between,” I do not mean to imply a state of lukewarm compromise, unwilling either to stand with dogmatic truth claims or to embrace the blasphemous assertions of our postmodern culture. Rather, these individuals fall between the target demographics of publishers producing two radically different types material. On the one hand, you have the hopelessly shallow slop that fills the shelves of most Christian bookstores; on the other, highly specialized academic works and Ph.D. dissertations laden with niche terminology and technical jargon. The Christian Middle-earther is not at home in either demographic. They have grown dissatisfied with the way challenging questions that arise from reading the Bible are brushed aside. Such questions are quickly dismissed with ready-made answers and theological safeguards or in some cases discouraged from being asked at all. They wonder with dismay why large swaths of the Bible are skimmed over—or not addressed at all—in their churches’ pulpits.
+By “in-between,” I do not mean to imply a state of lukewarm compromise, unwilling either to stand with dogmatic truth claims or to embrace the blasphemous assertions of our postmodern culture. Rather, these individuals fall between the target demographics of publishers producing two radically different types of material. On the one hand, you have the hopelessly shallow slop that fills the shelves of most Christian bookstores; on the other, highly specialized academic works and Ph.D. dissertations laden with niche terminology and technical jargon. The Christian Middle-earther is not at home in either demographic. They have grown dissatisfied with the way challenging questions that arise from reading the Bible are brushed aside. Such questions are quickly dismissed with ready-made answers and theological safeguards, or in some cases discouraged from being asked altogether. They wonder with dismay why large swaths of the Bible are skimmed over—or not addressed at all—in their churches’ pulpits.
 
 Unable to find answers to their questions within the ecclesiastical setting and lacking access to the scholarly literature that addresses them, Christian Middle-earthers often turn to less-than-ideal sources. Pseudoscience, conspiracy theories, ghost hunters, Bible codes, and end-times predictions are all standard fare. Heiser estimates that “three-quarters of what gets taught there doesn’t have a prayer of being correct.”
 
@@ -27,8 +27,8 @@ While we use the term CME to refer specifically to believing Christians, we also
 For these reasons, we want to share with CME the riches we have found in the study of Genesis 1-11. This commentary is by no means a lone voice. We have benefited from and are drawing upon many voices, old and new, that have illuminated these same truths. Those works have been a blessing to us amid the fog of CME, and we hope this work will likewise be a blessing to believers in the liminal space of Christian Middle-earth who desire to understand God’s Word on its own terms.
 
 # Footnotes
-[^1]: Dr. Michael S. Heiser, What is Christian Middle Earth, A Brief Explanation, https://drmsh.com/what-is-christian-middle-earth-a-brief-explanation/, Oct 9, 2017
+[^1]: Michael S. Heiser, "What Is Christian Middle Earth: A Brief Explanation," accessed October 9, 2017, https://drmsh.com/what-is-christian-middle-earth-a-brief-explanation/.
 
-[^2]: Alastair Roberts, Curiosity and the Divine Council, https://theopolisinstitute.com/conversations/curiosity-and-the-divine-council/, Oct 30, 2025
+[^2]: Alastair Roberts, "Curiosity and the Divine Council," accessed October 30, 2025, https://theopolisinstitute.com/conversations/curiosity-and-the-divine-council/.
 
-[^3]: While most English translations render the verb in [James 1.6](https://literalword.com/?q=Jas%201%3A6) "doubt" the Greek word caries the meaning of judging a matter.
+[^3]: While most English translations render the verb in James 1:6 as "doubt," the Greek word carries the meaning of judging a matter.
