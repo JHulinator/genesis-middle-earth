@@ -1,7 +1,8 @@
-{{ $path := .Get 0 }}
-{{ $text := .Get 1 | default $path }}
-{{ with .Site.GetPage $path }}
-<a href="{{ .RelPermalink }}">{{ $text }}</a>
-{{ else }}
+{{- $path := .Get 0 -}}
+{{- $text := .Get 1 | default $path -}}
+{{- $page := .Site.GetPage $path -}}
+{{- if and $page (not $page.Draft) (not (strings.Contains $page.RawContent "has not yet been written")) -}}
+<a href="{{ $page.RelPermalink }}">{{ $text }}</a>
+{{- else -}}
 <span class="future-link">{{ $text }}</span>
-{{ end }}
+{{- end -}}
