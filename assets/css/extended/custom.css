@@ -69,3 +69,42 @@ body {
 h1, h2, h3, h4 {
   font-family: var(--font-serif);
 }
+/* Obsidian-style callouts (layouts/_markup/render-blockquote.html) */
+.callout {
+  --callout-color: 122, 140, 109; /* default: accent green */
+  margin: 1.2em 0;
+  padding: 0;
+  border-radius: 6px;
+  border-left: 4px solid rgb(var(--callout-color));
+  background: rgba(var(--callout-color), 0.10);
+  overflow: hidden;
+}
+.callout-title {
+  padding: 0.6em 1em;
+  font-weight: 600;
+  color: rgb(var(--callout-color));
+  background: rgba(var(--callout-color), 0.12);
+}
+.callout-title a { color: inherit; text-decoration: none; margin-left: 0.3em; }
+.callout-content { padding: 0.4em 1em; }
+.callout-content > p { margin: 0.6em 0 !important; }
+.callout-reference { --callout-color: 139, 120, 101; }
+.callout-note, .callout-info { --callout-color: 68, 138, 255; }
+.callout-tip { --callout-color: 0, 191, 165; }
+.callout-warning { --callout-color: 236, 117, 0; }
+.callout-quote { --callout-color: 158, 158, 158; }
+
+/* Foldable callouts: > [!type]- (closed) / > [!type]+ (open) */
+details.callout > summary.callout-title {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+details.callout > summary.callout-title::-webkit-details-marker { display: none; }
+details.callout > summary.callout-title::after {
+  content: "▸";
+  margin-left: auto;
+  transition: transform 0.15s;
+}
+details.callout[open] > summary.callout-title::after { transform: rotate(90deg); }

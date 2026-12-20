@@ -1,0 +1,22 @@
+{{- if eq .Type "alert" -}}
+{{- $title := .AlertTitle | default (.AlertType | title) -}}
+{{- if .AlertSign -}}
+<details class="callout callout-{{ .AlertType }}" data-callout="{{ .AlertType }}"{{ if eq .AlertSign "+" }} open{{ end }}>
+  <summary class="callout-title"><span class="callout-title-inner">{{ $title | safeHTML }}</span></summary>
+  <div class="callout-content">
+    {{ .Text }}
+  </div>
+</details>
+{{- else -}}
+<div class="callout callout-{{ .AlertType }}" data-callout="{{ .AlertType }}">
+  <div class="callout-title"><span class="callout-title-inner">{{ $title | safeHTML }}</span></div>
+  <div class="callout-content">
+    {{ .Text }}
+  </div>
+</div>
+{{- end -}}
+{{- else -}}
+<blockquote>
+  {{ .Text }}
+</blockquote>
+{{- end -}}
