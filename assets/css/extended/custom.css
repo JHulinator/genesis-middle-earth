@@ -108,3 +108,7 @@ details.callout > summary.callout-title::after {
   transition: transform 0.15s;
 }
 details.callout[open] > summary.callout-title::after { transform: rotate(90deg); }
+
+.people { display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin: 2rem 0; }
+.people figure { text-align: center; margin: 0; }
+.people img { border-radius: 50%; object-fit: cover; aspect-ratio: 1; }

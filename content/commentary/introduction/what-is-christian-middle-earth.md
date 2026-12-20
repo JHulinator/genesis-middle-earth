@@ -1,9 +1,10 @@
 ---
-title: "What Is Christian Middle Earth"
-date: 2024-12-20T21:03:09-05:00
+title: What Is Christian Middle Earth
+date: 2026-12-20
 draft: false
 weight: 2
 tags: []
+showToc: true
 ---
 ![Map of Christian Middle-earth](/images/cme_map.jpg)
 Since the Enlightenment, a yawning gap has widened between how the Bible is studied in the pews of Christ’s Church and how it is studied in the ivory towers of academia. Blame for this chasm may be laid at the feet of both the intellectual slothfulness of many modern Christians and the pride of enlightened scholars, who often seek credibility within a system of study that relies on naturalistic presuppositions.
